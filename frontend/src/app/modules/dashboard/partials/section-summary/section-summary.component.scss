@@ -1,0 +1,54 @@
+@use '/src/assets/scss/abstracts/colors' as *;
+
+.summary-section {
+    .header {
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 29px;
+        letter-spacing: 0;
+        margin-bottom: 16px;
+    }
+
+    .summary-boxes {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+
+        & > * {
+            margin-bottom: 10px;
+
+            &:not(:last-child) {
+                margin-right: 10px;
+            }
+        }
+
+        .people-counter-limit {
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+        }
+
+        .fever-detected {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+
+            .circle {
+                background: $red;
+                width: 18px;
+                height: 18px;
+                border-radius: 50%;
+                margin-right: 5px;
+            }
+
+            .text {
+                font-weight: 600;
+                font-size: 12px;
+                line-height: 14px;
+                font-style: normal;
+            }
+        }
+
+    }
+}

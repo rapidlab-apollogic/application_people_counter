@@ -1,0 +1,22 @@
+<div class="summary-section">
+    <div class="header">
+        {{'Summary'}}
+    </div>
+    <div class="summary-boxes">
+        <app-counter-box
+            [label]="'People came in'"
+            [counter]="summaryData.entered"
+        ></app-counter-box>
+        <app-counter-box
+            [label]="'People came out'"
+            [counter]="summaryData.left"
+        ></app-counter-box>
+        <app-counter-box
+            [label]="'People in building now'"
+            [counter]="summaryData.inside"
+        ></app-counter-box>
+        <div class="people-counter-limit">
+            <span>{{'Limit of people: ' + (limit ? limit + '' : 'not set')}}</span>
+        </div>
+    </div>
+</div>

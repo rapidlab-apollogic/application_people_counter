@@ -1,0 +1,54 @@
+<div class="title">People counting</div>
+<div class="section-card">
+    <div class="section-header">
+        Select the number of threshold lines
+    </div>
+    <div class="section-body">
+        <div class="radio-option-box">
+            <input id="radio-1"
+                   name="options"
+                   type="radio"
+                   [value]="true"
+                   [(ngModel)]="isOneLineSelected"
+                   (ngModelChange)="deviceSettingsService.emitChange($event, DeviceSettingEnum.oneLine)">
+            <label for="radio-1">1</label>
+            <input id="radio-2"
+                   name="options"
+                   type="radio"
+                   [value]="false"
+                   [(ngModel)]="isOneLineSelected"
+                   (ngModelChange)="deviceSettingsService.emitChange($event, DeviceSettingEnum.oneLine)">
+            <label for="radio-2">2</label>
+        </div>
+        <div class="radio-option-legend">
+            <div>1 - person is counted when passes a single line</div>
+            <div>2 - person is counted when passes both lines</div>
+        </div>
+    </div>
+</div>
+<div class="section-card">
+    <div class="section-header">
+        Enter the location of the trashold lines
+    </div>
+    <div class="section-body">
+        <label class="label">Configure exact position of a line, by changing the percentage value of the screen view recognized as an 'inside' area.
+        </label>
+        <div class="threshold-container">
+            <div class="threshold-percent">
+                <input type="number"
+                       id="input-percentage"
+                       min="0" max="100"
+                       [(ngModel)]="linePosition"
+                       (ngModelChange)="deviceSettingsService.emitChange($event, DeviceSettingEnum.linePosition)">
+                <label for="input-percentage">% of screen</label>
+            </div>
+            <div class="threshold-img">
+                <app-threshold-img-lines
+                    [image]="image"
+                    [isOneLineSelected]="isOneLineSelected"
+                    [linePosition]="linePosition"
+                ></app-threshold-img-lines>
+            </div>
+        </div>
+    </div>
+</div>

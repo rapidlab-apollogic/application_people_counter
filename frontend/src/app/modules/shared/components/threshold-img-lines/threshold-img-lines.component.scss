@@ -1,0 +1,35 @@
+.wrapper {
+    width: 320px;
+    height: 240px;
+    position: relative;
+
+    img {
+        display: block;
+        height: 100%;
+    }
+
+    .first-line {
+        position: absolute;
+        box-sizing: border-box;
+        border: 2px solid red;
+        width: 100%;
+    }
+
+    .second-line {
+        position: absolute;
+        box-sizing: border-box;
+        border: 2px solid blue;
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .wrapper {
+        width: initial;
+        height: initial;
+
+        img {
+            width: 100%;
+        }
+    }
+}

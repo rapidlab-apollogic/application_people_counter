@@ -1,0 +1,20 @@
+// common colors
+$white                      : white;
+$light-gray                 : #F5F5F5;
+$gray                       : #6A6D70;
+$light-blue                 : #077CBD;
+$red                        : #E42519;
+
+// color scheme
+$color-primary              : $light-blue;
+$color-secondary            : #fff;
+$color-highlight            : #444;
+
+// specific element's colors
+$color-bg-dark              : $light-gray;
+$color-text                 : #363C5B;
+$color-border               : $gray;
+$color-border-active        : $light-blue;
+$color-border-invalid       : $red;
+$color-notification-bg-alert: $red;
+$color-notification-bg-info : $light-blue

@@ -1,0 +1,27 @@
+@use 'src/assets/scss/abstracts/colors' as *;
+
+.wrapper {
+    margin: 18px 40px;
+
+    .title {
+        color: $light-blue;
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 38px;
+        letter-spacing: 0;
+        margin-bottom: 24px;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, 10rem);
+        grid-gap: 24px;
+
+        .photo-time {
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 14px;
+            letter-spacing: 0;
+        }
+    }
+}

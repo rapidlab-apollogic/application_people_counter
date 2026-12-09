@@ -1,0 +1,35 @@
+<app-go-back></app-go-back>
+<div class="wrapper" (keyup.enter)="submit()">
+    <div class="title">Limit of people</div>
+    <div class="form-container">
+        <div class="form-control">
+            <label>Enter the limit of people staying in the building at the same time</label>
+            <input
+                [formControl]="limitControl"
+                type="number"
+                placeholder="e.g. 1 000">
+            <div *ngIf="showValidationMessage" class="alert alert-danger">
+                Incorrect value
+            </div>
+        </div>
+
+        <div class="form-control">
+        <div class="form-actions">
+            <button class="btn btn-cancel" (click)="cancel()">
+                Cancel
+            </button>
+            <button class="btn btn-submit" (click)="submit()" [disabled]="limitControl.invalid || sendingRequest">
+                <ng-container *ngIf="!sendingRequest">
+                    Save
+                </ng-container>
+                <ng-container *ngIf="sendingRequest">
+                    <div class="spinner-border spinner-border-sm" role="status">
+                        <span class="sr-only"></span>
+                    </div>
+                </ng-container>
+
+            </button>
+        </div>
+        </div>
+    </div>
+</div>

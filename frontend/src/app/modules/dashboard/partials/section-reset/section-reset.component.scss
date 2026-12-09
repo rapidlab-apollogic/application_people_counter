@@ -1,0 +1,51 @@
+.switch-container {
+    display: flex;
+    height: 20px;
+    margin-bottom: 16px;
+
+    img {
+        width: 40px;
+    }
+    .switch-label {
+        margin-left: 5px;
+    }
+}
+
+.reset-hour-container {
+    display: flex;
+
+    input {
+        width: 48px;
+        padding: 10px;
+        border: 1px solid #6A6D70;
+        border-radius: 2px;
+
+        &:disabled {
+            cursor: not-allowed;
+        }
+    }
+
+    .colon {
+        align-self: center;
+        margin: 0 8px;
+    }
+
+    .meridiem-container {
+        display: flex;
+        margin-left: 24px;
+        justify-content: space-between;
+        width: 84px;
+
+        .btn-meridiem {
+            width: 41px;
+
+            &:disabled {
+               background-color: #efefef;
+                border: 1px solid gray;
+                color: gray;
+                cursor: not-allowed;
+            }
+        }
+    }
+}
+

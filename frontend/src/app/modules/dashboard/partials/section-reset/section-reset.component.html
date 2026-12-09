@@ -1,0 +1,69 @@
+<div class="title">Counter reset</div>
+<div class="section-card">
+    <div class="section-header">
+        Resetting the counter manually
+    </div>
+    <div class="section-body">
+        <label class="label">
+            Reset information about people entering and leaving the building.
+        </label>
+        <div>
+            <button (click)="resetCounter()" [disabled]="isResetting" class="btn btn-submit">Reset the counter now</button>
+        </div>
+    </div>
+</div>
+<div class="section-card">
+    <div class="section-header">
+        Automatic daily counter reset
+    </div>
+    <div class="section-body">
+        <div class="switch-container" *ngIf="autoReset">
+            <img
+                (click)="autoReset = !autoReset; deviceSettingsService.emitChange(!autoReset, DeviceSettingEnum.autoReset)"
+                src="/assets/svg/switch-on.svg"
+                alt="switch ON">
+            <span class="switch-label">ON</span>
+        </div>
+        <div class="switch-container" *ngIf="!autoReset">
+            <img
+                (click)="autoReset = !autoReset; deviceSettingsService.emitChange(!autoReset, DeviceSettingEnum.autoReset)"
+                src="/assets/svg/switch-off.svg"
+                alt="switch OFF">
+            <span class="switch-label">OFF</span>
+        </div>
+        <label class="label">
+            Reset information about people entering and leaving the building.
+        </label>
+        <div class="reset-hour-container">
+            <input
+                type="number"
+                min="0"
+                max="12"
+                [ngModel]="resetHour"
+                (ngModelChange)="resetHour = $event; updateResetTime()"
+                [disabled]="!autoReset">
+            <div class="colon">:</div>
+            <input
+                type="number"
+                min="0"
+                max="59"
+                [ngModel]="resetMinutes"
+                (ngModelChange)="resetMinutes = $event; updateResetTime()"
+                [disabled]="!autoReset">
+            <div class="meridiem-container">
+                <button
+                    (click)="resetMeridiem = MeridiemEnum.AM; updateResetTime()"
+                    class="btn-meridiem"
+                    [ngClass]="{'btn-active': resetMeridiem === MeridiemEnum.AM}"
+                    [disabled]="!autoReset"
+                >AM</button>
+                <button
+                    (click)="resetMeridiem = MeridiemEnum.PM;
+                    updateResetTime()" class="btn-meridiem"
+                    [ngClass]="{'btn-active': resetMeridiem === MeridiemEnum.PM}"
+                    [disabled]="!autoReset"
+                >PM</button>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,48 @@
+@use '../abstracts/colors' as *;
+
+.btn {
+    padding: 10px;
+    border-radius: 4px;
+    min-width: 103px;
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center;
+    cursor: pointer;
+
+    &-submit {
+        color: $white;
+        background-color: $color-primary;
+        border: 1px solid $color-primary;
+    }
+
+    &-active {
+        color: $white;
+        background-color: $color-primary;
+        border: 1px solid $color-primary;
+    }
+
+    &-cancel {
+        color: $color-primary;
+        background: $white;
+        border: 1px solid $color-primary;
+    }
+
+    &-mark-as-read {
+        color: $color-primary;
+        background: $white;
+        border: 1px solid $white;
+    }
+
+    &-link {
+        color: $white;
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    &:disabled {
+        opacity: 50%;
+        cursor: not-allowed;
+    }
+
+}

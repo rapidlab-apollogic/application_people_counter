@@ -1,0 +1,28 @@
+.label {
+    margin-bottom: 12px;
+}
+
+.col-header {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 19px;
+    letter-spacing: 0;
+    color: #363C5B;
+    margin-bottom: 17px;
+}
+
+.cal-cell {
+    margin-bottom: 5px;
+
+    label {
+        display: unset;
+    }
+}
+
+.scheduler {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 10rem);
+    grid-row-gap: 20px;
+    grid-column-gap: 10px;
+    margin-bottom: 100px;
+}

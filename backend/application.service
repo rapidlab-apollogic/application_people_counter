@@ -1,0 +1,10 @@
+[Unit]
+Description=Gunicorn instance to serve python app
+After=network.target
+
+[Service]
+WorkingDirectory=/path/to/application_people_counter/backend
+ExecStart=/path/to/venv/bin/gunicorn --bind 0.0.0.0:5000 -k geventwebsocket.gunicorn.workers.GeventWebSocketWorker -w 1 main:app
+
+[Install]
+WantedBy=multi-user.target

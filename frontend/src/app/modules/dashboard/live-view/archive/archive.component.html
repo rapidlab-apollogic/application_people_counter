@@ -1,0 +1,23 @@
+<app-top-bar></app-top-bar>
+<div class="wrapper">
+    <app-go-back
+        [to]="'dashboard/live-view'"
+        [label]="'live view'"
+    ></app-go-back>
+    <div class="title">Photo archive of visitors with fever</div>
+    <div class="container" *ngIf="(imageCollection$ | async) as imageCollection">
+        <ng-container *ngIf="imageCollection?.length; else noItems">
+            <div *ngFor="let photo of imageCollection">
+                <img [src]="photo.srcPath" [alt]="photo.timestamp">
+                <div class="photo-time">
+                    {{(photo.timestamp * 1000) | date: 'short'}}
+                </div>
+            </div>
+        </ng-container>
+
+    </div>
+</div>
+
+<ng-template #noItems>
+    No items
+</ng-template>

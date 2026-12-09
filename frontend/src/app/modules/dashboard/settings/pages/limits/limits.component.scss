@@ -1,0 +1,54 @@
+@use 'src/assets/scss/abstracts/mixins' as *;
+.wrapper {
+    .title {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 38px;
+        letter-spacing: 0;
+        color: #077CBD;
+        margin-bottom: 24px;
+    }
+
+    .form-container {
+        @include flex(column, flex-start);
+        .form-control {
+            height: 125px;
+
+            label {
+                font-size: 16px;
+                font-weight: 700;
+                margin-bottom: 16px;
+            }
+
+            input {
+                width: 194px;
+                padding: 10px;
+                border: 1px solid #6A6D70;
+                border-radius: 2px;
+                box-sizing: border-box;
+            }
+
+            .alert {
+                width: 194px;
+                box-sizing: border-box;
+            }
+        }
+
+        .form-actions {
+            display: flex;
+            justify-content: flex-end;
+            width: 194px;
+
+            button {
+                min-width: 63px;
+                width: 63px;
+                margin-left: 16px;
+            }
+
+            button:disabled {
+                opacity: 0.5;
+            }
+        }
+
+    }
+}

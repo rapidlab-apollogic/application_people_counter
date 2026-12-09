@@ -1,0 +1,45 @@
+@use './colors' as *;
+
+@mixin flex($direction: row, $justify-content: unset, $align-items: unset) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify-content;
+    align-items: $align-items;
+}
+
+@mixin mat-dialog-container {
+    color: $white !important;
+    border-radius: 8px;
+}
+
+@mixin font-notification-title {
+    font-family: Lato, serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 29px;
+    letter-spacing: 0;
+    text-align: left;
+    color: $white;
+}
+
+@mixin font-notification-datetime {
+    font-family: Lato, serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: left;
+    color: $white;
+}
+
+@mixin font-notification-text {
+    font-family: Lato, serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: left;
+    color: $white;
+    padding-right: 10px;
+}

@@ -1,0 +1,54 @@
+<div class="title">Fever detection</div>
+<div class="section-card">
+    <div class="section-header">
+        Przedział czasu uwzględniany przez model min
+    </div>
+    <div class="section-body">
+        <label class="label">Po wybranym czasie nastapi odświeżenie modelu i usunięcie historii</label>
+        <select
+            [ngModel]="refresh"
+            (ngModelChange)="deviceSettingsService.emitChange($event, DeviceSettingEnum.refresh)"
+            class="input">
+            <option value="10">10min</option>
+            <option value="15">15min</option>
+            <option value="120">2h</option>
+            <option value="360">6h</option>
+            <option value="720">12h</option>
+        </select>
+    </div>
+</div>
+
+<div class="section-card">
+    <div class="section-header">
+        Usuwaj zdjęcia z archiwum starsze niż
+    </div>
+    <div class="section-body">
+        <select
+            [ngModel]="keepArchiveTime"
+            (ngModelChange)="deviceSettingsService.emitChange($event, DeviceSettingEnum.keepArchiveTime)"
+            class="input">
+            <option value="1">1 dzień</option>
+            <option value="7">7 dni</option>
+            <option value="14">14 dni</option>
+            <option value="21">21 dni</option>
+            <option value="28">28 dni</option>
+        </select>
+    </div>
+</div>
+
+<div class="section-card">
+    <div class="section-header">
+        Maksymalna liczba zdjęć w archiwum
+    </div>
+    <div class="section-body">
+        <select
+            [ngModel]="showLastImagesNumber"
+            (ngModelChange)="deviceSettingsService.emitChange($event, DeviceSettingEnum.showLastImagesNumber)"
+            class="input">
+            <option value="10">10</option>
+            <option value="25">25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+        </select>
+    </div>
+</div>

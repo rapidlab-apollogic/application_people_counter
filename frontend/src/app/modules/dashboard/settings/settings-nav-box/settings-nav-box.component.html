@@ -1,0 +1,8 @@
+<div class="wrapper" [ngClass]="{'pointer': !disabled, 'unavailable': disabled}" (click)="redirectTo()">
+    <div class="setting-icon">
+        <img src="{{imageSrc}}" alt="option">
+    </div>
+    <div class="setting-title">
+        {{title}}
+    </div>
+</div>

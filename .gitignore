@@ -1,0 +1,17 @@
+/.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+p36/
+
+# Frontend build output (generate with `npm run build`)
+backend/dist/
+
+# Node
+node_modules/
+
+# Local secrets
+.env

@@ -1,0 +1,58 @@
+<div class="notification-wrapper full" *ngIf="data.type === NotificationType.alert && data.srcPath">
+    <div class="item-icon">
+        <img src="assets/svg/temperature.svg" alt="temperature">
+    </div>
+    <div class="item-title">New Fever detected</div>
+    <div class="item-datetime" *ngIf="data.timestamp">
+        {{(data.timestamp * 1000) | date: 'mediumDate'}}
+        {{' at '}}
+        {{(data.timestamp * 1000) | date: 'mediumTime'}}
+    </div>
+    <div class="item-text">
+        {{data.message}}
+    </div>
+    <div class="item-buttons">
+        <div class="btn btn-mark-as-read" (click)="markAsReadAction()">Mark as read</div>
+        <div class="btn btn-link" (click)="photoArchiveAction()">Photo archive</div>
+    </div>
+    <div class="item-photo">
+        <img [src]="data.srcPath" alt="fever_image">
+    </div>
+</div>
+
+<div class="notification-wrapper short" *ngIf="data.type === NotificationType.alert && !data.srcPath">
+    <div class="item-icon">
+        <img src="assets/svg/temperature.svg" alt="temperature">
+    </div>
+    <div class="item-title">New Fever detected</div>
+    <div class="item-datetime" *ngIf="data.timestamp">
+        {{(data.timestamp * 1000) | date: 'mediumDate'}}
+        {{' at '}}
+        {{(data.timestamp * 1000) | date: 'mediumTime'}}
+    </div>
+    <div class="item-text">
+        {{data.message}}
+    </div>
+    <div class="item-buttons">
+        <div class="btn btn-mark-as-read" (click)="markAsReadAction()">Mark as read</div>
+        <div class="btn btn-link" (click)="photoArchiveAction()">Photo archive</div>
+    </div>
+</div>
+
+<div class="notification-wrapper short" *ngIf="data.type === NotificationType.info">
+    <div class="item-icon">
+        <img src="assets/svg/temperature.svg" alt="temperature">
+    </div>
+    <div class="item-title">Exceeding the limit</div>
+    <div class="item-datetime" *ngIf="data.timestamp">
+        {{(data.timestamp * 1000) | date: 'mediumDate'}}
+        {{' at '}}
+        {{(data.timestamp * 1000) | date: 'mediumTime'}}
+    </div>
+    <div class="item-text">
+        {{data.message}}
+    </div>
+    <div class="item-buttons">
+        <div class="btn btn-mark-as-read" (click)="markAsReadAction()">Mark as read</div>
+    </div>
+</div>

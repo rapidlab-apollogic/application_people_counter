@@ -1,0 +1,37 @@
+@use 'src/assets/scss/abstracts/colors' as *;
+@use 'src/assets/scss/abstracts/mixins' as *;
+
+nav {
+    @include flex(row, flex-start, unset);
+    background-color: $white;
+
+    div {
+        &:first-child {
+            margin-left: 41px;
+        }
+
+        &:last-child {
+            margin-left: 28px;
+        }
+
+        .link {
+            display: block;
+            font-weight: 800;
+            text-decoration: none;
+            padding: 14px 0 10px 0;
+        }
+
+        .active {
+            border-bottom: 3px solid $light-blue;
+        }
+    }
+}
+
+.wrapper {
+    @include flex(row, center);
+    background-color: $color-bg-dark;
+    padding: 24px 32px;
+    box-sizing: border-box;
+}
+
+

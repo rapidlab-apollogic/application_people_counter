@@ -1,0 +1,17 @@
+@use '../abstracts/mixins' as *;
+
+.form-container {
+    @include flex(column, center, center);
+}
+
+.form-control {
+    @include flex(column, flex-start, unset);
+    width: 311px;
+    height: 100px;
+}
+
+@media (max-width: 400px) {
+    .form-control {
+        height: 110px;
+    }
+}

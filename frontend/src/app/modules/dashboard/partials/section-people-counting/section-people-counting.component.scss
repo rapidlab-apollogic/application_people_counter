@@ -1,0 +1,67 @@
+.label {
+    margin-bottom: 12px;
+}
+
+.radio-option {
+    &-box {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-bottom: 17px;
+
+        input {
+            height: 21px;
+            margin-right: 10px;
+        }
+
+        #radio-2 {
+            margin-left: 34px;
+        }
+    }
+
+    &-legend {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19px;
+        letter-spacing: 0;
+    }
+}
+
+.threshold-container {
+    flex: 200px 1;
+    flex-wrap: wrap;
+    display: flex;
+
+    .threshold-percent {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        height: 37px;
+        align-items: center;
+
+        input {
+            width: 40px;
+            padding: 8px;
+            margin-right: 13px;
+        }
+        label {
+            display: block;
+            margin-right: 19px;
+        }
+    }
+
+    .threshold-img {
+        img {
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width: 400px) {
+    .threshold-container {
+        .threshold-img {
+            width: 100%;
+        }
+    }
+}

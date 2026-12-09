@@ -1,0 +1,21 @@
+<app-go-back xmlns="http://www.w3.org/1999/html"></app-go-back>
+<div class="wrapper">
+    <div class="title">Device settings</div>
+
+    <ng-container *ngIf="(deviceSettings$ | async) as deviceSettings">
+        <app-section-people-counting
+            [image]="deviceSettings.image"
+            [isOneLineSelected]="deviceSettings.oneLine"
+            [linePosition]="deviceSettings.linePosition"
+        ></app-section-people-counting>
+        <app-section-reset
+            [autoReset]="deviceSettings.autoReset"
+            [resetTime]="deviceSettings.resetTime"
+        ></app-section-reset>
+        <app-section-advanced
+            [scheduler]="deviceSettings.scheduler"
+        ></app-section-advanced>
+    </ng-container>
+
+
+</div>

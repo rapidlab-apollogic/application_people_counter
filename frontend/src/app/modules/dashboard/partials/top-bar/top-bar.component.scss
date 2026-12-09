@@ -1,0 +1,52 @@
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 17.5px 32px 17.5px 24px;
+    background: #fff;
+
+    .container {
+        &-logo {
+            width: 200px;
+            height: 19.5px;
+
+            img {
+                height: 100%;
+            }
+        }
+
+        &-logout {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+
+            .logout {
+                font-size: 14px;
+                font-weight: 500;
+                line-height: 17px;
+                letter-spacing: 0;
+                text-align: left;
+                padding-right: 10px;
+            }
+
+            img {
+                width: 19.5px;
+                height: 19.5px;
+            }
+        }
+    }
+}
+
+@media (max-width: 324px) {
+    .wrapper {
+        flex-direction: column;
+        align-items: center;
+
+        .container {
+            &-logo {
+                display: flex;
+                justify-content: center;
+                padding: 10px;
+            }
+        }
+    }
+}

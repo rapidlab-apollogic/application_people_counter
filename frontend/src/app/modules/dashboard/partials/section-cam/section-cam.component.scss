@@ -1,0 +1,69 @@
+.cam-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-radius: 0;
+    margin-bottom: 16px;
+
+    &.one_column {
+        justify-content: center;
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            min-height: 240px;
+
+            img {
+                width: 100%;
+            }
+
+            &.empty {
+                padding: 50px 0;
+            }
+        }
+    }
+
+    &.two_columns {
+        .container {
+            width: 50%;
+            min-height: 240px;
+
+            img {
+                width: 100%;
+            }
+
+            &.empty {
+                padding: 50px 0;
+            }
+        }
+    }
+}
+
+@media (max-width: 700px) {
+    .cam-section {
+        &.one_column {
+            justify-content: center;
+
+            .container {
+                width: 100%;
+
+                img {
+                    width: 100%;
+                }
+            }
+        }
+
+        &.two_columns {
+            justify-content: center;
+
+            .container {
+                width: 100%;
+                max-width: 320px;
+
+                img {
+                    width: 100%;
+                }
+            }
+        }
+    }
+}

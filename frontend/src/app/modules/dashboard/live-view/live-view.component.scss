@@ -1,0 +1,39 @@
+@use 'src/assets/scss/abstracts/colors' as *;
+@use 'src/assets/scss/abstracts/mixins' as *;
+
+:host {
+    width: 100%;
+}
+
+.date-time-section {
+    @include flex(row, space-between);
+    margin-bottom: 9px;
+
+    .current-time, .start-time {
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 14px;
+        letter-spacing: 0;
+        text-align: left;
+    }
+}
+
+.photo-archive-section {
+    @include flex(row, flex-end);
+    margin-bottom: 16px;
+
+    a {
+        font-style: normal;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 17px;
+        text-decoration-line: underline;
+        color: $color-primary;
+    }
+}
+
+@media (min-width: 800px) {
+    :host {
+        width: 800px;
+    }
+}

@@ -1,0 +1,19 @@
+<div class="cam-section" [ngClass]="{'one_column': !(showFeverCam && showCounterCam), 'two_columns': showFeverCam && showCounterCam}">
+
+    <ng-container *ngIf="showFeverCam">
+        <div class="container">
+            <img [src]="feverPath" alt="fever_img">
+        </div>
+    </ng-container>
+    <ng-container *ngIf="showCounterCam">
+        <div class="container">
+            <img [src]="counterPath" alt="counter_img">
+        </div>
+    </ng-container>
+
+    <!-- no streams available -->
+    <div class="container empty" *ngIf="!showFeverCam && !showCounterCam">
+        No streams available
+    </div>
+
+</div>

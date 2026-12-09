@@ -1,0 +1,26 @@
+.title {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 29px;
+    letter-spacing: 0;
+    color: #363C5B;
+    margin-bottom: 24px;
+}
+
+.section-card {
+    margin-bottom: 24px;
+
+    .section-header {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 22px;
+        letter-spacing: 0;
+        color: #363C5B;
+        margin-bottom: 8px;
+    }
+    .section-body {
+        display: flex;
+        flex-direction: column;
+        max-width: 600px;
+    }
+}

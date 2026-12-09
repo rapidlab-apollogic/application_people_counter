@@ -1,0 +1,15 @@
+<div class="wrapper" (click)="dialogService.closeModal($event)">
+    <div class="container" (click)="dialogService.closeModal($event)">
+        <div class="header">
+            {{'Change password'}}
+        </div>
+        <div class="body">
+            {{'Jeżeli zapomniałeś hasła musisz zresetować urządzenie przytrzymując przycisk X przez 3 s.'}}
+        </div>
+        <div class="footer">
+            <button class="btn btn-submit" (click)="dialogService.closeModal($event)">
+                Ok
+            </button>
+        </div>
+    </div>
+</div>

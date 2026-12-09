@@ -1,0 +1,37 @@
+<div class="wrapper" (keyup.enter)="submit($event)">
+    <div class="container">
+        <div class="header">
+            <img src="/assets/svg/logo.svg" alt="logo">
+            <h1>PEOPLE COUNTER</h1>
+        </div>
+
+        <form class="form-container">
+            <div class="form-control">
+                <!-- next line was added only for browser purposes -->
+                <input hidden type="text" autocomplete="username">
+                <label>Password</label>
+                <app-password-field
+                    [control]="password"
+                    [autocomplete]="'current-password'"
+                ></app-password-field>
+                <div *ngIf="password.errors && password.errors['required'] && password.touched" class="alert alert-danger">
+                    Password is required
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button (click)="submit($event)" [disabled]="password.invalid || loggingIn" class="btn btn-submit">
+                    <ng-container *ngIf="!loggingIn">
+                        Log in
+                    </ng-container>
+                    <ng-container *ngIf="loggingIn">
+                        <div class="spinner-border spinner-border-sm" role="status">
+                            <span class="sr-only"></span>
+                        </div>
+                    </ng-container>
+                </button>
+            </div>
+        </form>
+
+    </div>
+</div>

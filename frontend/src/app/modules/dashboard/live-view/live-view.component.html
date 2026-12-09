@@ -1,0 +1,21 @@
+<div class="date-time-section">
+    <div class="current-time">
+        {{currentTime | date: 'EEEE, d MMM y, hh:mm'}}
+    </div>
+    <div class="start-time">
+        {{generalInfo.start || ''}}
+    </div>
+</div>
+
+<app-section-device-name
+    [generalInfo]="generalInfo"
+></app-section-device-name>
+
+<app-section-cam
+    [showCounterCam]="generalInfo.counter"
+></app-section-cam>
+
+<app-section-summary *ngIf="generalInfo.counter"
+    [limit]="generalInfo.limit"
+></app-section-summary>
+

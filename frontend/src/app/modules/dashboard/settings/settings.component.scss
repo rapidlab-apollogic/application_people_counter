@@ -1,0 +1,17 @@
+@use 'src/assets/scss/abstracts/colors' as *;
+
+.wrapper {
+    .title {
+        color: $light-blue;
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 38px;
+        letter-spacing: 0;
+        margin-bottom: 24px;
+    }
+
+    .settings-sections {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}

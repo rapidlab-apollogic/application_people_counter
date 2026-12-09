@@ -1,0 +1,89 @@
+{
+    "root": true,
+    "ignorePatterns": [
+        "projects/**/*"
+    ],
+    "overrides": [
+        {
+            "files": [
+                "*.ts"
+            ],
+            "parserOptions": {
+                "project": [
+                    "tsconfig.json"
+                ],
+                "createDefaultProgram": true
+            },
+            "extends": [
+                "plugin:@angular-eslint/recommended",
+                "plugin:@angular-eslint/template/process-inline-templates"
+            ],
+            "rules": {
+                "@angular-eslint/directive-selector": [
+                    "error",
+                    {
+                        "type": "attribute",
+                        "prefix": "app",
+                        "style": "camelCase"
+                    }
+                ],
+                "@angular-eslint/component-selector": [
+                    "error",
+                    {
+                        "type": "element",
+                        "prefix": "app",
+                        "style": "kebab-case"
+                    }
+                ],
+                "@typescript-eslint/ban-ts-comment": "warn",
+                "@typescript-eslint/member-ordering": "off",
+                "@typescript-eslint/no-explicit-any": "off",
+                "@typescript-eslint/no-non-null-assertion": "off",
+                "curly": 1,
+                "eol-last": [
+                    "error",
+                    "always"
+                ],
+                "for-in": 0,
+                "indent": ["error", 4, {"SwitchCase": 1}],
+                "max-len": [
+                    "error",
+                    {
+                        "code": 140
+                    }
+                ],
+                "member-access": 0,
+                "no-bitwise": 1,
+                "no-console": 1,
+                "no-debugger": 1,
+                "no-empty": 0,
+                "no-eval": 1,
+                "no-input-rename": 0,
+                "no-labels": "error",
+                "no-multi-spaces": [
+                    "error"
+                ],
+                "no-non-null-assertion": 0,
+                "no-restricted-imports": [
+                    1,
+                    "rxjs/Rx"
+                ],
+                "no-string-literal": 0,
+                "no-trailing-spaces": "error",
+                "object-literal-sort-keys": 0,
+                "prefer-const": 1,
+                "radix": 1,
+                "variable-name": 0
+            }
+        },
+        {
+            "files": [
+                "*.html"
+            ],
+            "extends": [
+                "plugin:@angular-eslint/template/recommended"
+            ],
+            "rules": {}
+        }
+    ]
+}
